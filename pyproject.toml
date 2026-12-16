@@ -1,18 +1,19 @@
 [project]
 name = "brain-games"
 version = "0.1.0"
-description = "Add your description here"
+description = "Набор консольных игр на Python для развития логики"
 readme = "README.md"
 authors = [
     { name = "wilhelm_keller", email = "d.tsepelev1604@mail.ru" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "prompt>=0.4.1",
 ]
 
 [project.scripts]
 brain-games = "brain_games.scripts.brain_games:main"
+brain-even = "brain_games.scripts.brain_even:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
@@ -26,10 +27,10 @@ dev = [
 [tool.ruff]
 line-length = 80
 
-[lint]
+[tool.ruff.lint]
 preview = true
 select = ["E", "F", "I", "C90", "UP", "B", "S", "FURB", "RUF"]
 
-[lint.per-file-ignores]
+[tool.ruff.lint.per-file-ignores]
 "__init__.py" = ["unused-import"]
 "tests/**" = ["assert"]
