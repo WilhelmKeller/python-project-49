@@ -22,8 +22,17 @@ cd python-project-49
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель --># brain-games
 
+Игра «Чётное число» из курса Хекслета. Реализована на Python, зависимости управляются через `uv`, код проверяется `ruff`.
+
+[![asciicast](https://asciinema.org/a/9QbUBY5NfZtQLoir.svg)](https://asciinema.org/a/9QbUBY5NfZtQLoir)
+
+## Установка и запуск
+
+```bash
+uv sync
+brain-even  
 ---
 
 <details>
